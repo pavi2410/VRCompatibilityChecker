@@ -4,7 +4,7 @@ dependencies:
   - $compose.foundation
   - $compose.material3
   # Compose integration with Android activities
-  - androidx.activity:activity-compose:1.10.1
+  - androidx.activity:activity-compose:1.13.0
 
 settings:
   android:
@@ -16,4 +16,3 @@ settings:
     #   enabled: true
     #   propertiesFile: /Users/pavi2410/AppInventor/keystore.properties
   compose: enabled
-  junit: junit-4
