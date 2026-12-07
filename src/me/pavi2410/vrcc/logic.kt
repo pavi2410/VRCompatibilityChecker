@@ -17,7 +17,7 @@ fun computeCompatibilityResults(context: Context): CheckResults {
      * - Accelerometer = required
      * - Gyro = required
      * - Screen Size >= 5"
-     * - Android >= Lollipop (API 21) == Min SDK version
+     * - Android >= Nougat (API 24) == Min SDK version
      * - RAM >= 2 GB
      */
     val isCompatible = with(phoneInfo) {

@@ -11,8 +11,7 @@ settings:
     namespace: "appinventor.ai_pavitragolchha.VR"
     applicationId: "appinventor.ai_pavitragolchha.VR"
     versionCode: 23
-    versionName: "2025.12"
-    # signing:
-    #   enabled: true
-    #   propertiesFile: /Users/pavi2410/AppInventor/keystore.properties
+    versionName: "2026.12"
+    # reads ./keystore.properties (gitignored)
+    signing: enabled
   compose: enabled
