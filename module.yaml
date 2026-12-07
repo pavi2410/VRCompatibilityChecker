@@ -9,6 +9,7 @@ dependencies:
 settings:
   android:
     namespace: "appinventor.ai_pavitragolchha.VR"
+    applicationId: "appinventor.ai_pavitragolchha.VR"
     versionCode: 23
     versionName: "2025.12"
     # signing:
